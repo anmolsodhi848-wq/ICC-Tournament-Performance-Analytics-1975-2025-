@@ -1,8 +1,8 @@
-# ICC-Tournament-Performance-Analytics-1975-2025-
+# ICC Tournament Performance Analytics (1975–2026)
 
 ## Project Objective
 
-Deliver a data-driven analysis of ICC tournaments (1975–2025) to identify sustained high performers, compare cross-format dominance, assess hosting impact, analyze competitive trends, benchmark cricketing ecosystems, and convert historical data into strategic performance intelligence.
+Deliver a data-driven analysis of ICC tournaments (1975–2026) to identify sustained high performers, compare cross-format dominance, assess hosting impact, analyze competitive trends, benchmark cricketing ecosystems, and convert historical data into strategic performance intelligence.
 
 
 ## Dataset Source
@@ -12,9 +12,9 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 ## Key Performance Indicators (KPIs)
 
-1. Total Number of ICC Tournaments Hosted-33
-2. Total ODI World Cups Hosted-12
-3. Total T20 World Cups Hosted-9
+1. Total Number of ICC Tournaments Hosted-35
+2. Total ODI World Cups Hosted-13
+3. Total T20 World Cups Hosted-10
 4. Total Champions Trophy Editions Hosted-9
 5. Total World Test Championships Hosted-3
 
@@ -23,7 +23,7 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 1. **Historical Data Consolidation**
 
-   1. Standardized ICC records across four formats (1975–2025).
+   1. Standardized ICC records across four tournament types (1975–2026).
    2. Structured by:
       1. Tournament type
       2. Nation
@@ -53,15 +53,15 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 ## Dashboard
 
-<img width="1908" height="1036" alt="image" src="https://github.com/user-attachments/assets/80859734-2aa8-4a6d-863c-5309f91fd03b" />
+![ICC Tournament Performance Insights dashboard](images/dashboard.png)
 
 
 ## Project Insights
 
 **1. Structural Dominance Is Concentrated Among 3–4 Core Nations**
 
-   1. Australia leads ODI championships and maintains the highest semi-final consistency.
-   2. India demonstrates strong cross-format presence (ODI, T20, Champions Trophy).
+   1. Australia leads ODI championships (6 of 13) and shares the highest ODI semi-final count (9) with New Zealand.
+   2. India demonstrates strong cross-format presence, with 8 titles across ODI (2), T20 (3) and Champions Trophy (3).
    3. New Zealand and England show sustained knockout-stage penetration.
    4. Elite dominance cluster is narrow, indicating high entry barriers to sustained success.
 
@@ -69,17 +69,17 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 **2. Semi-Final Consistency Is the Strongest Indicator of Structural Strength**
 
-   1. Australia and New Zealand show the highest ODI semi-final frequency.
-   2. India leads in cross-format semi-final appearances.
-   3. Pakistan shows strong T20 semi-final penetration.
+   1. Australia and New Zealand show the highest ODI semi-final frequency (9 each).
+   2. India leads in cross-format semi-final appearances (20), followed by Australia and New Zealand (18 each).
+   3. India, England and Pakistan lead T20 semi-final appearances (6 each).
 
 **Strategic Insight:** Semi-final frequency is a better proxy for systemic competitiveness than isolated titles.
 
 **3. Title Conversion Efficiency Differentiates Good from Great**
 
-  1. New Zealand shows strong final and semi-final appearances but lower championship conversion.
-  2. Australia converts deep runs into titles more efficiently.
-  3. India demonstrates balanced conversion across formats.
+  1. New Zealand shows strong final and semi-final appearances but lower championship conversion (2 titles from 8 finals, 25%).
+  2. Australia converts deep runs into titles more efficiently (10 titles from 14 finals, 71%).
+  3. India has the most final appearances (15) and converts 8 of them (53%).
 
 **Executive Implication:** Championship mindset and high-pressure execution capabilities create competitive separation.
 
@@ -92,21 +92,21 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 **5. T20 Format Introduces Competitive Volatility**
   
-  1. T20 titles are more evenly distributed.
+  1. T20 titles are more evenly distributed: India has 3, England and West Indies 2 each.
   2. Semi-final appearances are less concentrated than in the ODI.
 
 **Executive Insight:** Short-format cricket lowers structural barriers and increases tactical volatility, enabling emerging parity.
 
 **6. Champions Trophy Reflects Elite Consolidation**
 
-  1. Semi-final participation is primarily dominated by the top five cricketing nations.
+  1. Semi-final participation is led by India and South Africa (6 each), followed by Australia (5).
   2. Limited editions create higher competitive density.
 
 **Strategic Signal:** Shorter tournament cycles amplify elite dominance.
 
 **7. Hosting Concentration Does Not Guarantee Competitive Advantage**
    
-   1. England and India host frequently across formats.
+   1. England (9) and India (7) host most often across ODI, T20 and Champions Trophy, counting co-hosted editions.
    2. Hosting does not correlate proportionally with title dominance.
 
 **Board-Level Conclusion:** Infrastructure advantage alone does not ensure performance outcomes; structural talent depth is decisive.
@@ -114,7 +114,7 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 **8. Multi-Format Adaptability Defines Modern Leadership**
   
   1. India demonstrates consistent presence across all tournament stages and formats.
-  2. Australia maintains ODI strength but relatively lower T20 dominance compared to newer trends.
+  2. Australia maintains ODI strength but has only 1 T20 title.
 
 **Executive Imperative:** Future dominance will depend on cross-format adaptability, not single-format specialization.
 

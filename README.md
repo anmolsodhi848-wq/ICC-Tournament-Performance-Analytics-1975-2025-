@@ -55,10 +55,7 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 ![ICC Tournament Performance Insights dashboard](images/dashboard.png)
 
-**Notes on this dashboard version:**
-
-- The ODI World Cups card shows 12; the correct count is 13.
-- `ICC Tournaments.xlsx` does not yet include the 2026 T20 World Cup.
+*Note: `ICC Tournaments.xlsx` does not yet include the 2026 T20 World Cup.*
 
 
 ## Project Insights

@@ -53,7 +53,7 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 ## Dashboard
 
-<img width="1907" height="975" alt="image" src="https://github.com/user-attachments/assets/c3dcf9b5-e8ce-409c-9e99-41622d1b334e" />
+<img width="1908" height="1036" alt="image" src="https://github.com/user-attachments/assets/80859734-2aa8-4a6d-863c-5309f91fd03b" />
 
 
 ## Project Insights

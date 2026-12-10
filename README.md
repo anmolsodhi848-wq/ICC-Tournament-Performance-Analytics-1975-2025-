@@ -1,4 +1,4 @@
-# ICC-Tournament-Performance-Analytics-1975-2025-
+# ICC Tournament Performance Analytics (1975–2026)
 
 ## Project Objective
 
@@ -54,8 +54,6 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 ## Dashboard
 
 ![ICC Tournament Performance Insights dashboard](images/dashboard.png)
-
-*Note: `ICC Tournaments.xlsx` does not yet include the 2026 T20 World Cup.*
 
 
 ## Project Insights

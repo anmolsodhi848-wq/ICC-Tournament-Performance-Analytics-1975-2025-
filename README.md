@@ -55,11 +55,9 @@ https://github.com/anmolsodhi848-wq/ICC-Tournament-Performance-Analytics-1975-20
 
 ![ICC Tournament Performance Insights dashboard](images/dashboard.png)
 
-**Notes on this dashboard version** (the figures in this README are the corrected ones):
+**Notes on this dashboard version:**
 
-- The title reads 1975–2025, but the data includes the 2026 T20 World Cup.
 - The ODI World Cups card shows 12; the correct count is 13.
-- T20 semi-final counts should be 6 for India (shown 5), 6 for England (shown 5) and 4 for South Africa (shown 3).
 - `ICC Tournaments.xlsx` does not yet include the 2026 T20 World Cup.
 
 
